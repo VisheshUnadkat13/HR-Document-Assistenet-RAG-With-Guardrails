@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langain-groq
+langchain-core
+faiss-cpu
+streamlit
+langchain-text-splitter
+
+fastembed
+nemoguardrails
